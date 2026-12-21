@@ -1,0 +1,11 @@
+{
+  "name": "abis-food",
+  "version": "1.0.0",
+  "description": "Abi\u2019s Food \u2014 Taste Like Home. Cloud kitchen website.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
